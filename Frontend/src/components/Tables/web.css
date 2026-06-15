@@ -1,0 +1,97 @@
+/* Service list container */
+.service-section {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  outline: none;
+}
+
+/* Each service card */
+.service-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1.5px solid #e5e7eb; /* light gray */
+  background-color: #f9fafb;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 0.75rem;
+  min-height: 90px; /* ensures same height */
+  transition: all 0.25s ease-in-out;
+}
+
+/* Highlight when selected */
+.service-card.active {
+  background-color: #e6fffa;
+  border-color: #14b8a6;
+}
+
+/* Service icon */
+.service-icon {
+  color: #14b8a6;
+  font-size: 1.5rem;
+  margin-right: 0.75rem;
+}
+
+/* Service details */
+.service-details {
+  flex: 1;
+  margin-left: 0.5rem;
+}
+
+.service-name {
+  font-weight: 600;
+  color: #111827;
+}
+
+.service-price {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Quantity and buttons */
+.quantity-box {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  background-color: #14b8a6;
+  color: white;
+  border-radius: 1rem;
+  padding: 0.4rem 0.6rem;
+  margin-right: 0.5rem;
+}
+
+.quantity-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: white;
+  color: #14b8a6;
+  font-weight: bold;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+}
+
+.quantity-btn:hover {
+  background-color: #f0fdfa;
+}
+
+.add-btn {
+  padding: 0.5rem 1rem;
+  background-color: #14b8a6;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #0d9488;
+}

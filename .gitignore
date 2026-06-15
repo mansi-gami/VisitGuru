@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+stderr.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Firebase service account (contains private keys)
+notification.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+tmp/
+
+# Build output
+dist/
+build/
